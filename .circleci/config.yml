@@ -1,0 +1,12 @@
+version: 2.1
+jobs:
+  build-and-test:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - checkout
+      - run: echo "zeroshield circleci test"
+workflows:
+  build-and-test:
+    jobs:
+      - build-and-test
